@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T21:34:12+00:00",
+  "checked_at": "2026-12-15T04:43:50+00:00",
   "apps": [
     {
       "name": "L-Acoustics Soundvision",
@@ -12,7 +12,7 @@
     {
       "name": "L-Acoustics Network Manager",
       "check_url": "https://www.l-acoustics.com/products/network-manager/",
-      "latest_version": "2026.2.1",
+      "latest_version": "2026.3",
       "download_mac": null,
       "download_win": null,
       "error": null
